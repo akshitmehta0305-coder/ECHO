@@ -1,0 +1,8 @@
+Options -Indexes
+Require all denied
+
+# The converter is intentionally an HTTP endpoint; it performs its own
+# login, CSRF, input validation, and output checks.
+<Files "file-tools.php">
+    Require all granted
+</Files>
